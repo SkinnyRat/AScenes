@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/player.gd" id="1_3vyb7"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_g2els"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qhqgy"]
+
+[node name="Player" type="CharacterBody3D" unique_id=1360870110]
+motion_mode = 1
+script = ExtResource("1_3vyb7")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=349912808]
+mesh = SubResource("BoxMesh_g2els")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1616520559]
+shape = SubResource("BoxShape3D_qhqgy")
